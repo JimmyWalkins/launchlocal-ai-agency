@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+streamlit
+sqlite3
+twilio
+sendgrid
+python-dotenv
+pandas
+jinja2
+pillow
+requests
+schedule
+pydantic
+# For production: openai or groq or anthropic for LLM
+# google-ads
+# facebook-business
